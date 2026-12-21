@@ -7,8 +7,9 @@
 
 #### My projects
 
-- **[Dike monitoring dashboard](github.com/Nayy0/dike-monitoring-dasboard)** - a real-time monitoring dashboard for dike surveillance, built with Svelte 5 and TypeScript.
-- **[Tower defense](github.com/Yanko77/towerdefense)** - an academic team project. It aims to develop a tower defense-style video game in Java. [Here](github.com/Nayy0/towerdefense-en) is the english version with a translated readme.
+- **[Dike monitoring dashboard](https://github.com/Nayy0/dike-monitoring-dashboard)** - a real-time monitoring dashboard for dike surveillance, built with Svelte 5 and TypeScript.
+- **[Tower defense](https://github.com/Yanko77/towerdefense)** - an academic team project. It aims to develop a tower defense-style video game in Java. [Here](https://github.com/Nayy0/towerdefense-en) is the english version with a translated readme.
+- **[Plush marketplace](https://github.com/Nayy0/plush-marketplace)** - a marketplace web application built with React, featuring a filterable product catalog and a shopping cart.
 
 #### Tech I work with
 
@@ -32,7 +33,7 @@
 
 #### Get in touch
 
-Fell free to contact me!
+Feel free to contact me!
 
-- By mail : nay.benessalah.pro@gmail.com 
+- By mail : nay.benessalah.pro@gmail.com
 - On [LinkedIn](https://www.linkedin.com/in/nayssam-benessalah/)
